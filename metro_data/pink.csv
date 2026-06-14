@@ -1,0 +1,21 @@
+PINK LINE METRO STATION FARE DETAILS,,,,,,,,,,,,,,,,,,,,
+FARE INFO,,,,,,,,,,,,,,,,,,,,
+SL NO,CODE,STATION NAMES,Kalena Agrahara,Hulimavu,IIMB (Indian Institute of Management Bangalore),JP Nagar 4th Phase,Jayadeva Hospital (Interchange ? Yellow Line),Tavarekere (Swagath Road Cross),Dairy Circle (Future interchange ? Red Line),Lakkasandra,Langford Town,National Military School,Mahatma Gandhi Road (Interchange ? Purple Line),Shivajinagar,Cantonment Railway Station (Railway interchange),Pottery Town,Tannery Road,Venkateshpura,Kadugundanahalli,Nagawara (Interchange ? Blue Line)
+1,KLNA,Kalena Agrahara,X,10,10,20,20,30,30,40,40,50,50,60,60,60,60,60,70,70
+2,HLMV,Hulimavu,10,X,10,10,20,20,30,30,40,40,50,50,60,60,60,60,60,70
+3,IIMB,IIMB (Indian Institute of Management Bangalore),10,10,X,10,10,20,20,30,30,40,40,50,50,60,60,60,60,60
+4,JPNP,JP Nagar 4th Phase,20,10,10,X,10,10,20,20,30,30,40,40,50,50,60,60,60,60
+5,JDVA,Jayadeva Hospital (Interchange ? Yellow Line),20,20,10,10,X,10,10,20,20,30,30,40,40,50,50,60,60,60
+6,TVRK,Tavarekere (Swagath Road Cross),30,20,20,10,10,X,10,10,20,20,30,30,40,40,50,50,60,60
+7,DRCL,Dairy Circle (Future interchange ? Red Line),30,30,20,20,10,10,X,10,10,20,20,30,30,40,40,50,50,60
+8,LKSD,Lakkasandra,40,30,30,20,20,10,10,X,10,10,20,20,30,30,40,40,50,50
+9,LFTN,Langford Town,40,40,30,30,20,20,10,10,X,10,10,20,20,30,30,40,40,50
+10,NMSL,National Military School,50,40,40,30,30,20,20,10,10,X,10,10,20,20,30,30,40,40
+11,MGRD,Mahatma Gandhi Road (Interchange ? Purple Line),50,50,40,40,30,30,20,20,10,10,X,10,10,20,20,30,30,40
+12,SVJR,Shivajinagar,60,50,50,40,40,30,30,20,20,10,10,X,10,10,20,20,30,30
+13,CNRS,Cantonment Railway Station (Railway interchange),60,60,50,50,40,40,30,30,20,20,10,10,X,10,10,20,20,30
+14,PTTN,Pottery Town,60,60,60,50,50,40,40,30,30,20,20,10,10,X,10,10,20,20
+15,TNRD,Tannery Road,60,60,60,60,50,50,40,40,30,30,20,20,10,10,X,10,10,20
+16,VKTP,Venkateshpura,60,60,60,60,60,50,50,40,40,30,30,20,20,10,10,X,10,10
+17,KGDH,Kadugundanahalli,70,60,60,60,60,60,50,50,40,40,30,30,20,20,10,10,X,10
+18,NGWR,Nagawara (Interchange ? Blue Line),70,70,60,60,60,60,60,50,50,40,40,30,30,20,20,10,10,X

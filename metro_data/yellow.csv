@@ -1,0 +1,19 @@
+YELLOW LINE METRO STATION FARE DETAILS,,,,,,,,,,,,,,,,,,
+FARE INFO,,,FARE INFO,,,,,,,,,,,,,,,
+SL NO,CODE,STATION NAMES,Rashtreeya Vidyalaya Road (RV Road),Ragigudda,Jayadeva Hospital,BTM Layout,Central Silk Board,Bommanahalli,Hongasandra,Kudlu Gate,Singasandra,Hosa Road,Beratena Agrahara,Electronic City,Infosys Foundation Konappana Agrahara,Huskur Road,Biocon Hebbagodi,Delta Electronics Bommasandra
+1,RVRD,Rashtreeya Vidyalaya Road,X,10,10,20,20,30,30,40,40,50,50,60,60,60,60,60
+2,RGGD,Ragigudda,10,X,10,10,20,20,30,30,40,40,50,50,60,60,60,60
+3,JDVA,Jayadeva Hospital,10,10,X,10,10,20,20,30,30,40,40,50,50,60,60,60
+4,BTML,BTM Layout,20,10,10,X,10,10,20,20,30,30,40,40,50,50,60,60
+5,CSBD,Central Silk Board,20,20,10,10,X,10,10,20,20,30,30,40,40,50,50,60
+6,BMNH,Bommanahalli,30,20,20,10,10,X,10,10,20,20,30,30,40,40,50,50
+7,HGSD,Hongasandra,30,30,20,20,10,10,X,10,10,20,20,30,30,40,40,50
+8,KLGT,Kudlu Gate,40,30,30,20,20,10,10,X,10,10,20,20,30,30,40,40
+9,SGSD,Singasandra,40,40,30,30,20,20,10,10,X,10,10,20,20,30,30,40
+10,HSRD,Hosa Road,50,40,40,30,30,20,20,10,10,X,10,10,20,20,30,30
+11,BTAG,Beratena Agrahara,50,50,40,40,30,30,20,20,10,10,X,10,10,20,20,30
+12,ELCT,Electronic City,60,50,50,40,40,30,30,20,20,10,10,X,10,10,20,20
+13,KPAG,Infosys Foundation Konappana Agrahara,60,60,50,50,40,40,30,30,20,20,10,10,X,10,10,20
+14,HKRD,Huskur Road,60,60,60,50,50,40,40,30,30,20,20,10,10,X,10,10
+15,HBGD,Biocon Hebbagodi,60,60,60,60,50,50,40,40,30,30,20,20,10,10,X,10
+16,BMSD,Delta Electronics Bommasandra,60,60,60,60,60,50,50,40,40,30,30,20,20,10,10,X
